@@ -3,7 +3,7 @@
 
 package:
   name: r-tester
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b648af99d2cadfd402ae91c39a55f7b25c9ee6e5e98b69963ef42419c800f9ee
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
